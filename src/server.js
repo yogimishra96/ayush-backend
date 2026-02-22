@@ -12,7 +12,9 @@ app.use(cors({
   origin: [
     process.env.FRONTEND_URL || 'http://localhost:4200',
     'http://localhost:4200',
-    'http://localhost:3000'
+    'http://localhost:3000',
+      'https://ayush-frontend.web.app',
+    'https://ayush-frontend.firebaseapp.com'
   ],
   credentials: true
 }));
